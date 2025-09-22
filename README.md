@@ -1,6 +1,5 @@
 # Ghazi — Data Scientist & ML 👋
-**Undergraduate Data Science (BINUS University)** — I build ML models, data visualizations, and small web apps.  
-This GitHub highlights my programming work: notebooks, models, and deployments.
+**Undergraduate Data Science (BINUS University)** — I analyze data, build ML models, and make data-driven solutions.
 
 ---
 
