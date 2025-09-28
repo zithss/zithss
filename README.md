@@ -5,9 +5,9 @@
 
 ## 🔭 Featured projects
 - **Laptop Price Prediction** — Predicts laptop prices (EUR) from hardware specs using XGBoost (Optuna-tuned).  
-  _Notebook / Model_: `laptop-price-prediction`
+  _Notebook_: `laptop-price-prediction`
 - **Denoising Autoencoder** — Conv autoencoder + light U-Net to remove synthetic Gaussian noise from pistachio images.  
-  _Notebook / Demo_: `denoising-autoencoder`
+  _Notebook_: `denoising-autoencoder`
 - **Loan Approval Classification (Deployment)** — My first deployed ML app (Streamlit) for loan approval classification.  
   _Live_: https://midtermloan-model.streamlit.app
 - **Multivariable LSTM — AT Forecast** — Next-hour air temperature forecasting with LSTM (multivariate input).  
